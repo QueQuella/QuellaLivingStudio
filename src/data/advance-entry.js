@@ -14,4 +14,5 @@ window.StudioEntries.log[13] = `
       </tbody>
     </table>
   </div>
+  <figure class="project-log-wide"><a href="./assets/working-log/note14/settings.webp" target="_blank" rel="noopener"><img src="./assets/working-log/note14/settings.webp" width="2048" height="1221" style="max-width:100%;height:auto" loading="lazy" alt="Programming Dream settings showing Xbox controls, keyboard and mouse bindings, and the object archive"></a></figure>
 </article>`;
