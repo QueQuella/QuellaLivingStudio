@@ -110,10 +110,19 @@ window.StudioNotes = [
     project: "programming-dream",
     cover: "./assets/working-log/week12/controller.webp",
   },
-  ...Array.from({ length: 5 }, (_, i) => ({
-    id: "note-" + String(i + 14).padStart(2, "0"),
-    title: "Programming Dream / Log " + String(i + 14).padStart(2, "0"),
-    shortTitle: "Dream / Log " + String(i + 14).padStart(2, "0"),
+  {
+    id: "note-14",
+    title: "PD Advance — Object & Interaction Design",
+    shortTitle: "Dream / Object Design",
+    date: "2026.12.01",
+    type: "Programming Dream / Development Log",
+    summary: "Six benchmark objects · Historical context · World VFX · Interaction design",
+    project: "programming-dream",
+  },
+  ...Array.from({ length: 4 }, (_, i) => ({
+    id: "note-" + String(i + 15).padStart(2, "0"),
+    title: "Programming Dream / Log " + String(i + 15).padStart(2, "0"),
+    shortTitle: "Dream / Log " + String(i + 15).padStart(2, "0"),
     date: "—.—.—",
     type: "Programming Dream / Upcoming Log",
     project: "programming-dream",
