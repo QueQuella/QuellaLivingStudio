@@ -112,8 +112,8 @@ window.StudioNotes = [
   },
   {
     id: "note-14",
-    title: "PD Advance — Object & Interaction Design",
-    shortTitle: "Dream / Object Design",
+    title: "PD_Advance01",
+    shortTitle: "PD_Advance01",
     date: "2026.12.01",
     type: "Programming Dream / Development Log",
     summary: "Six benchmark objects · Historical context · World VFX · Interaction design",
